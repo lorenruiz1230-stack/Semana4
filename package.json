@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+const press=require('express');
+const app= express();
+app.get('/'(req,res)=>{
+  res.sendc'servidor funcionando correctamente');});
+app.listen(3000,c)=>{
+console.log(_servidor ejecutandose en puerto 3000');});
+
+
